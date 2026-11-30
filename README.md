@@ -1,6 +1,6 @@
 # Classic Online Shop 🛍️
 
-A modern, high-performance, and responsive full-stack e-commerce web platform built with **React 19**, **Vite 7**, and **Node.js / Express 5**. The project showcases an evolutionary multi-phase software development journey—from static prototype to production-grade, PWA-enabled full-stack application deployed on Vercel.
+A modern, high-performance, and responsive full-stack e-commerce web platform built with **React 19**, **Vite 7**, and **Node.js / Express 5**. The project showcases an evolutionary multi-phase software development journey—from static prototype to production-grade, PWA-enabled full-stack application deployed on Vercel
 
 ---
 
